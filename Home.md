@@ -32,16 +32,18 @@ Simple tool to create an Excel with information stored in Elasticsearch.
 
 A sheet with all the hits
 
-![excel_hits](https://ibb.co/cwLWEz)
+![excel_hits](https://image.ibb.co/cwLWEz/001.png)
 
 A sheet for every aggregation
 
-![aggs1](https://ibb.co/iJ6cnK)
+![aggs1](https://image.ibb.co/iJ6cnK/002.png)
 
-![aggs2](https://ibb.co/ey8OSK)
+![aggs2](https://image.ibb.co/g7vEZz/003.png)
 
 ## NOTES
 
 In query, " shall be replaced with '
+
 Doesn't support nested aggregations.
+
 Contribute!
